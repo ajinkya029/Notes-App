@@ -49,13 +49,13 @@ notes-app/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/notes-app.git
+git clone https://github.com/ajinkya029/Notes-App.git
 ```
 
 ### 2. Navigate to the project
 
 ```bash
-cd notes-app
+cd Notes-App
 ```
 
 ### 3. Open the project
@@ -127,8 +127,6 @@ JSON.parse(localStorage.getItem("notes")) || [];
 ### ➕ Adding and Deleting a Note
 
 ![Add Note](./screenshots/add-and-delete-note.png)
-
----
 
 ---
 
